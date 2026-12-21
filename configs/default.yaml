@@ -1,0 +1,30 @@
+# Shared EuroSAT transfer learning sweep configuration
+dataset:
+  repo_id: blanchon/EuroSAT_RGB
+  fallback_repo_id: timm/eurosat-rgb
+  num_classes: 10
+  split_seed: 42
+
+seeds: [42, 43, 44]
+fractions: ["1%", "10%", "100%"]
+
+steps:
+  "1%": 300
+  "10%": 600
+  "100%": 1500
+
+batch_size:
+  "1%": 32
+  "10%": 64
+  "100%": 64
+
+training:
+  weight_decay: 0.01
+  warmup_frac: 0.05
+  grad_clip: 1.0
+  n_evals: 6
+
+wandb:
+  entity: "<your-wandb-team>"
+  project: "eurosat-transfer-learning"
+  enabled: true

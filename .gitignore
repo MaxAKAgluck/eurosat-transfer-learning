@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter / Colab / Kaggle
+.ipynb_checkpoints/
+kaggle_working/
+
+# Data, checkpoints, and logs (never commit large binaries or raw images)
+data/
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.zip
+wandb/
+
+# Secrets & OS files
+.env
+.DS_Store
+Thumbs.db

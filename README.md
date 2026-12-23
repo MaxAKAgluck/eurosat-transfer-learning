@@ -1,6 +1,6 @@
 # Transfer Learning on Satellite Images (EuroSAT)
 
-Bachelor Machine Learning group project comparing CNNs (`ResNet-18` scratch baseline, `ResNet-50`) and Vision Transformers (`ViT-S/16`, `DINOv2 ViT-S/14`) across linear probing, partial fine-tuning, full fine-tuning, and hand-coded PyTorch LoRA on 1%, 10%, and 100% of EuroSAT RGB.
+Group project repo for the Machine Learning course. We compare CNNs (`ResNet-18` scratch baseline, `ResNet-50`) and Vision Transformers (`ViT-S/16`, `DINOv2 ViT-S/14`) across linear probing, partial fine-tuning, full fine-tuning, and hand-coded PyTorch LoRA on 1%, 10%, and 100% of EuroSAT RGB.
 
 - **Framework:** PyTorch only (no TensorFlow/Keras)
 - **Dataset:** EuroSAT RGB (27,000 Sentinel-2 images, 10 classes, fixed 60/20/20 split: 16,200 train / 5,400 val / 5,400 test)
@@ -11,10 +11,10 @@ Bachelor Machine Learning group project comparing CNNs (`ResNet-18` scratch base
 
 | Member | Branch Prefix | Primary Ownership |
 | :--- | :--- | :--- |
-| `[Member 1 Name]` | `m1/` | `src/data/`, `src/models/baseline.py` — EuroSAT data pipeline, 3-seed stratified subsets, EDA, augmentations, scratch `ResNet-18` baseline |
-| `[Member 2 Name]` | `m2/` | `src/models/cnn.py` — Pretrained `ResNet-50` regimes (linear probe, partial, full FT) and Helber et al. (98.57%) reproduction/tuning |
-| `[Member 3 Name]` | `m3/` | `src/models/vit.py`, `src/models/lora.py` — `ViT-S/16` & `DINOv2-S/14` regimes, pure-PyTorch `LoRALinear` implementation and comparison |
-| `[Member 4 Name]` | `m4/` | `src/engine/`, `src/eval/`, `README.md` — Shared trainer, AMP/Kaggle 2x T4 runner, WandB logging, 3-seed sweeps, tuning, and error analysis |
+| Sebastian Rojas | `m1/` | `src/data/`, `src/models/baseline.py` — EuroSAT data pipeline, 3-seed stratified subsets, EDA, augmentations, scratch `ResNet-18` baseline |
+| Ivan Khomiakov | `m2/` | `src/models/cnn.py` — Pretrained `ResNet-50` regimes (linear probe, partial, full FT) and Helber et al. (98.57%) reproduction/tuning |
+| Oleg Kuchmezov | `m3/` | `src/models/vit.py`, `src/models/lora.py` — `ViT-S/16` & `DINOv2-S/14` regimes, pure-PyTorch `LoRALinear` implementation and comparison |
+| Maksim Poksevatkin | `m4/` | `src/engine/`, `src/eval/`, `README.md` — Shared trainer, AMP/Kaggle 2x T4 runner, WandB logging, 3-seed sweeps, tuning, and error analysis |
 
 ## Repository Structure
 

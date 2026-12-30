@@ -26,7 +26,6 @@ training:
   n_evals: 6
 
 wandb:
-  # put our wandb team name here once we create it (leave null to log under my personal account for now)
-  entity: null
+  entity: "maxakagluck-"
   project: "eurosat-transfer-learning"
   enabled: true

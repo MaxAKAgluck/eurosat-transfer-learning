@@ -11,6 +11,7 @@ kaggle_working/
 
 # Data, checkpoints, and logs (never commit large binaries or raw images)
 data/
+outputs/
 *.pt
 *.pth
 *.ckpt
